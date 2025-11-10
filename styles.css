@@ -1,0 +1,57 @@
+body {
+    background-color:rgb(45, 45, 43);
+    margin: 0;
+}
+
+h1, h2, p, a {
+    color: white;
+    text-decoration: none;
+    margin: 4%;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+#head {
+    display: flex;
+}
+
+header {
+    background-image: url("bilder/header.png");
+}
+
+#seriebox {
+    display:flex;
+    justify-content: center;
+
+}
+
+#bildserie {
+    width: 50%;
+    border: 1px, solid, white;
+    
+
+}
+
+#indexbox {
+    text-align: center;
+}
+
+#indexserie {
+    width: 50%;
+    border-radius: 2%;
+    object-fit: cover;
+}
+
+a:hover {
+    color:rgb(119, 119, 119);
+}
+
+@media (min-width: 600px) {
+        #bildserie {
+        width: 35%;
+        }
+
+}
