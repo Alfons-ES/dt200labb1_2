@@ -9,6 +9,10 @@ h1, h2, p, a {
     margin: 4%;
 }
 
+h1 {
+    font-size: 20px;
+}
+
 nav {
     display: flex;
     justify-content: center;
@@ -20,8 +24,9 @@ nav {
 
 header {
     background-image: url("bilder/header.png");
+    background-size:cover;
+    
 }
-
 #seriebox {
     display:flex;
     justify-content: center;
@@ -40,7 +45,7 @@ header {
 }
 
 #indexserie {
-    width: 50%;
+    width: 80%;
     border-radius: 2%;
     object-fit: cover;
 }
@@ -49,9 +54,22 @@ a:hover {
     color:rgb(119, 119, 119);
 }
 
+#portrait {
+    width:300px;
+}
+
 @media (min-width: 600px) {
         #bildserie {
         width: 35%;
+        }
+        h1{
+            font-size: 2em;
+        }
+        #portrait {
+            width:400px;
+        }
+        #indexserie {
+            width: 50%;
         }
 
 }
